@@ -39,6 +39,12 @@ impl HingeSensor {
         raw_str.trim().parse().map_err(|_| io::Error::new(io::ErrorKind::InvalidData, "Invalid raw value"))
     }
 
+    pub fn read_raw2(&self) -> Result<i32, io::Error> {
+        let raw_path = self.path.join("in_angl0_raw");
+        let raw_str = fs::read_to_string(raw_path)?;
+        raw_str.trim().parse().map_err(|_| io::Error::new(io::ErrorKind::InvalidData, "Invalid raw value"))
+    }
+
     pub fn read_scale(&self) -> f64 {
         let scale_path = self.path.join("in_angl_scale");
         fs::read_to_string(scale_path)
