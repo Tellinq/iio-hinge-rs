@@ -1,6 +1,6 @@
-use std::fs::{self, File};
-use std::io::{self, BufRead};
-use std::path::{Path, PathBuf};
+use std::fs;
+use std::io;
+use std::path::PathBuf;
 use std::thread;
 use std::time::Duration;
 
@@ -64,6 +64,6 @@ mod tests {
 
     #[test]
     fn test_detect() {
-        let sensors = HingeSensor::detect();
+        let _sensors = HingeSensor::detect();
     }
 }

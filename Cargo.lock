@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "hinge"
+name = "iio-hinge-rs"
 version = "0.1.0"
